@@ -1,1 +1,2 @@
-console.log('bye')
+const obj = require('./index')
+console.log(obj)
