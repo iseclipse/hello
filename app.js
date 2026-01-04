@@ -1,2 +1,8 @@
-const obj = require('./index')
-console.log(obj)
+
+
+const name = 'ag'
+const age = 24;
+module.exports = {
+    name,
+    age
+}

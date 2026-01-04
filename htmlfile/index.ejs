@@ -1,0 +1,13 @@
+<html lang="en">
+<%- include('./home.ejs') %>
+    
+<body>
+    
+    <% Blog.forEach(Blogs=> { %>
+        <h1><%= Blogs.name %></h1>
+        <p><%= Blogs.age %></p>
+    <% }) %>
+
+
+</body>
+</html>
